@@ -1,0 +1,7 @@
+pymupdf
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-core
+sentence-transformers
+faiss-cpu
